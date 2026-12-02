@@ -47,7 +47,7 @@ I am currently a Research Assistant Professor in the Department of Ocean Science
 - *2025.09*: 🎉 Welcome **Xiangdong Xu** to join the group!
 - *2024.08*: 🎉 One paper received the **“Wiley China Excellent Author Program”** recognition.
 - *2024.06*: 🎉 Congratulations to **Songjiang Feng** on his PhD admission at Beijing Normal University!
-- *2023.11*: 🎉 Join ODMP@HKUST as Postdoctoral Fellow.
+- *2023.11*: 🎉 Join ODMP@HKUST as Postdoctoral Fellow. 
 
 
 # 💻 Professional Experience
