@@ -1,5 +1,9 @@
 <meta charset="utf-8">
 
+{% if page.url == "/" %}
+<meta name="googlebot" content="noindex">
+{% endif %}
+
 {% include seo.html %}
 
 <meta name="HandheldFriendly" content="True">
