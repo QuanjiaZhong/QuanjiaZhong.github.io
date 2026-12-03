@@ -29,7 +29,8 @@ I am currently a Research Assistant Professor in the Department of Ocean Science
 
 
 # 🔥 News
-- *2026.11*: 🎉**Quanjia Zhong** serves as an Associate Editor for **Climate Dynamics**.
+- *2026.12*: 🎉 One paper was accepted by **Meteorology and Atmospheric Physics**.
+- *2026.12*: 🎉**Quanjia Zhong** serves as an Associate Editor for **Climate Dynamics**.
 - *2026.11*: 🎉 One paper was accepted by **npj Climate and Atmospheric Science**.
 - *2026.10*: 🎉 **Quanjia Zhong** serves as an Associate Editor for **Journal of Geophysical Research: Atmospheres**.
 - *2026.10*: 🎉 One paper was accepted by **Earth's Future**.
@@ -119,7 +120,7 @@ I am currently a Research Assistant Professor in the Department of Ocean Science
 24. Yujie Liu, Yang Li, Ruiqiang Ding, **Quanjia Zhong**#, and Shifei Tu (2023). Differences in precipitation characteristics before and after rapid intensification of tropical cyclones over the western North Pacific Ocean (in Chinese). Journal of Guangdong Ocean University, 43(3), 1–9.
 ## Preprints
 25. Songjiang Feng, Jianping Li, Wansuo Duan, Jie Feng, Fei Xie, Xiaowei Huai, Ruiqiang Ding#, and **Quanjia Zhong**#, 2026: AI-driven operational forecasting systems redefine the bounds of weather predictability. Submitted to *npj Climate and Atmospheric Science*, **Accepted**.
-26. Haowei Chen, Qun Tian#, **Quanjia Zhong**#, Cuicui Gao, and Jianping Gan, 2026: Urbanization-Induced Regional Climate Change in the Pearl River Delta. Submitted to *Meteorology and Atmospheric Physics*, **Minor Revision**.
+26. Haowei Chen, Qun Tian#, **Quanjia Zhong**#, Cuicui Gao, and Jianping Gan, 2026: Urbanization-Induced Regional Climate Change in the Pearl River Delta. Submitted to *Meteorology and Atmospheric Physics*, **Accepted**.
    
 ## Authorized invention patent
 1. **Quanjia Zhong**, Ruiqiang Ding, 2024. Method for Generating Ensemble Initial Perturbations of Regional Numerical Models and Forecasting System. Chinese Patent 202310381547X
